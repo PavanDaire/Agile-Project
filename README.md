@@ -22,7 +22,3 @@ Branching Strategy
 •	feature/payment – Payment functionality development
 
 
-6.	Scroll down to the Commit changes section.
-7.	Enter commit message: Add project README
-8.	Select Commit directly to main.
-9.	Click Commit changes.
